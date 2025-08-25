@@ -1,0 +1,7 @@
+body {
+  background-image: url('back.jpg');
+  filter: grayscale(100%);
+   justify-content: center;
+   display:flex;
+
+}
